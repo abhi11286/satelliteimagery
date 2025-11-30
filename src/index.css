@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* MapLibre GL CSS overrides */
+.maplibregl-canvas {
+  outline: none;
+}
+
+.maplibregl-ctrl-group button {
+  @apply bg-white hover:bg-gray-100 text-gray-800 border border-gray-300 rounded transition-colors;
+}
+
+.maplibregl-ctrl-group button:not(:last-child) {
+  border-bottom: none;
+}
+
+.maplibregl-ctrl-group button.active {
+  @apply bg-blue-500 text-white;
+}
